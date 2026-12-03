@@ -1,0 +1,80 @@
+﻿@model WebApplication1.Models.ProfileModel
+@{
+    ViewData["Title"] = "Olivia's Edit Portfolio";
+}
+<div class="profile-bg">
+    <header class="bg-section">
+        <h1 class="text-center"><b>@ViewData["Title"]</b></h1>
+        <h2 class="text-center"><b>About Me</b></h2>
+        <section class="about-me">
+                <div>
+                <p><b>Name:</b> @Model.Name</p>
+                <p><b>Age:</b> @Model.Age</p>
+                <p><b>Education:</b> @Model.Education</p>
+                <p><b>Tools:</b> @Model.Tools</p>
+                <p><b>Hobbies:</b> @Model.Hobbies</p>
+                <p><b>Interests:</b> @Model.Interests</p>
+            </div>
+            <div class="img">
+                <img src="@Model.ImagePath" height="200"/>
+            </div>
+        </section>
+    </header>
+    <main>
+        <h2 class="text-center bg-section"><b>Video Edits</b></h2>
+        <section class="edit">
+            <div class="edit-box">
+                <iframe src="https://www.youtube.com/embed/MS6d9D2SyfM" allowfullscreen></iframe>
+            </div>
+            <div class="edit-box">
+                <iframe src="https://www.youtube.com/embed/GnMlcQbTIL4" allowfullscreen></iframe>
+            </div>
+            <div class="edit-box">
+                <iframe src="https://www.youtube.com/embed/v478Ezi3-o8" allowfullscreen></iframe>
+            </div>
+            <div class="edit-box">
+                <iframe src="https://www.youtube.com/embed/mMNry_jzj1A" allowfullscreen></iframe>
+            </div>
+            <div class="edit-box">
+                <iframe src="https://www.youtube.com/embed/aOi3afE3BO8" allowfullscreen></iframe>
+            </div>
+        </section>
+        <h2 class="text-center bg-section"><b>Audio Edits</b></h2>
+        <section class="edit">
+            <div class="edit-box">
+                <iframe src="https://www.youtube.com/embed/ldqxcV38_AM?si=5ZzQMrwCRfDdG9Fm" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            </div>
+            <div class="edit-box">
+                <iframe src="https://www.youtube.com/embed/nHr5LfBrF6g?si=fW6xz2aJRfzUn2de" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            </div>
+            <div class="edit-box">
+                <iframe src="https://www.youtube.com/embed/GW8i1e_BDyk?si=JbIHpjU9a-5W1aEl" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            </div>
+            <div class="edit-box">
+                <iframe src="https://www.youtube.com/embed/j3eVbz6lqOo?si=XDhQkTEg9dXRrUCk" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            </div>
+        </section>
+    </main>
+    <footer class="bg-section">
+        <h2 class="text-center"><b>My Social Media</b></h2>
+        <h3 class="text-center"><i>Click the links to see more of my content! :D</i></h3>
+        <section class="edit">
+            <div class="link-btn">
+                <a href="https://www.instagram.com/luna_hugger?rpxt=MTZiczB4Y3o0bnoxeQ==">
+                    <img src="/images/1.png" height="200"/></a>
+      
+            </div>
+            <div class="link-btn">
+                <a href="https://youtube.com/@@lunahugger418?si=Jn7SI40lv6okxCj-">
+                    <img src="/images/2.png" height="200"/></a>
+      
+            </div>
+            <div class="link-btn">
+                <a href="https://www.tiktok.com/@@luna_laine4?_r=1&_t=ZS-9AORoMiLbTZ">
+                    <img src="/images/3.png" height="200"/></a>
+      
+            </div>
+        </section>
+    </footer>
+    
+</div>
